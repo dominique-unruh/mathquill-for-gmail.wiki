@@ -1,4 +1,6 @@
-This plugin (Greasemonkey userscript) allows you to edit formulas in Gmail messages using a graphical formula editor.
+# MathQuill for Gmail
+
+This plugin (or Greasemonkey userscript) allows you to edit formulas in Gmail messages using a graphical formula editor.
 
 The script uses [MathQuill] (http://mathquill.com/) as the formula
 editor, and the [CodeCogs server] (https://latex.codecogs.com/) (with
@@ -22,8 +24,8 @@ Further topics:
 ## Quirks
 
 The plugin has a number of quirks:
-* If you close the compose window, or Gmail while a formula editor is still open, a textbox and some useless characters will be included in your mail. Always leave the formula editor with enter. (issue #3)
-* When clicking on a formula to edit it, the formula editor will appear, but there will also be Gmail's menu for resizing the picture! You can simply ignore it, it vanishes as soon as you start typing. (issue #4)
+* If you close the compose window, or Gmail while a formula editor is still open, a textbox and some useless characters will be included in your mail. Always leave the formula editor with enter. ([Issue #3](https://github.com/dominique-unruh/mathquill-for-gmail/issues/3))
+* When clicking on a formula to edit it, the formula editor will appear, but there will also be Gmail's menu for resizing the picture! You can simply ignore it, it vanishes as soon as you start typing. ([Issue #4](https://github.com/dominique-unruh/mathquill-for-gmail/issues/4))
 
 (For anything you would like fixed, please express so in the corresponding [issue] (https://github.com/dominique-unruh/mathquill-for-gmail/issues). I am more likely to try and fix a problem if there is expressed interest.)
 
