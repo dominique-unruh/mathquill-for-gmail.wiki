@@ -2,8 +2,8 @@
 
 This browser plugin allows you to edit formulas in Gmail messages using a graphical formula editor.
 
-The script uses [MathQuill] (http://mathquill.com/) as the formula
-editor, and the [CodeCogs server] (https://latex.codecogs.com/) (with
+The script uses [MathQuill](http://mathquill.com/) as the formula
+editor, and the [CodeCogs server](https://latex.codecogs.com/) (with
 their generous permission [\[1\]](#codecogs)) for generating the images.
 
 ## Installation
@@ -16,12 +16,12 @@ For Chrome, use the "Install from source" method instead.
 
 * Download the sources into some directory DIR. (E.g., https://github.com/dominique-unruh/mathquill-for-gmail/archive/install.zip, or clone from https://github.com/dominique-unruh/mathquill-for-gmail/tree/install.)
 * Install DIR as a plugin in your browser:
-** In Firefox, open about:debugging, and in the "Add Ons"-tab, click "Load Temporary Add-on". Then select any file in DIR.
-** In Chrome/Chromium, go to chrome://extensions/, select "Developer mode", click "Load unpacked extension...", and select DIR.
+    * In Firefox, open about:debugging, and in the "Add Ons"-tab, click "Load Temporary Add-on". Then select any file in DIR.
+    * In Chrome/Chromium, go to chrome://extensions/, select "Developer mode", click "Load unpacked extension...", and select DIR.
 
 If you edit the source in DIR, you will have to click "Reload" on the page where you installed the plugin.
 
-Installing from source may work with other browsers, too, if they support WebExtensions, but I have not tried this out.
+Installing from source may work with other browsers, too, if they support [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions), but I have not tried this out.
 
 ## Usage
 
