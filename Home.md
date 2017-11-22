@@ -16,7 +16,7 @@ Alternatively, you can [install directly from source](https://github.com/dominiq
 
 ## Usage
 
-When editing a mail, press Ctrl-M to insert a formula. Edit the formula that appears in the interactive formula editor. Press enter to convert it into a picture. (You have to exit the formula editor via enter, otherwise the picture will not be updated.)
+When editing a mail, press Ctrl-M to insert a formula. Edit the formula that appears in the interactive formula editor (using a LaTeX-like input syntax). Press enter to convert it into a picture. (You have to exit the formula editor via enter, otherwise the picture will not be updated.)
 
 To edit an existing formula, either click on it, or position the cursor after it and press Ctrl-M.
 
