@@ -14,7 +14,7 @@ For Chrome, go to https://chrome.google.com/webstore/detail/mathquill-for-gmail/
 
 ### Install from source
 
-* Download the sources into some directory DIR. (E.g., https://github.com/dominique-unruh/mathquill-for-gmail/archive/install.zip, or clone from https://github.com/dominique-unruh/mathquill-for-gmail/tree/install.)
+* Download the sources into some directory DIR. (E.g., https://github.com/dominique-unruh/mathquill-for-gmail/archive/install.zip, or clone from https://github.com/dominique-unruh/mathquill-for-gmail/tree/install. Here "install" could also be "master" or a tag for a specific version.)
 * Install DIR as a plugin in your browser:
     * In Firefox, open about:debugging, and in the "Add Ons"-tab, click "Load Temporary Add-on". Then select any file in DIR.
     * In Chrome/Chromium, go to chrome://extensions/, select "Developer mode", click "Load unpacked extension...", and select DIR.
