@@ -2,7 +2,7 @@
 
 This browser plugin allows you to edit formulas in Gmail messages using a graphical formula editor.
 
-The script uses [MathQuill](http://mathquill.com/) as the formula
+The plugin uses [MathQuill](http://mathquill.com/) as the formula
 editor, and the [CodeCogs server](https://latex.codecogs.com/) (with
 their generous permission [\[1\]](#codecogs)) for generating the images.
 
