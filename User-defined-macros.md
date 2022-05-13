@@ -1,5 +1,3 @@
-**[Not supported in the deployed version yet.]**
-
 For commonly used formulas, it is possible to define macros.
 For example, the following macro definition defines the macro `\norm`.
 
