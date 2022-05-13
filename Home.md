@@ -1,4 +1,4 @@
-# MathQuill for Gmail
+# MathQuill for Gmail/Thunderbird
 
 This browser plugin allows you to edit formulas in Gmail messages using a graphical formula editor.
 
@@ -13,6 +13,8 @@ For Firefox, go to https://addons.mozilla.org/en-US/firefox/addon/mathquill-for-
 For Chrome, go to https://chrome.google.com/webstore/detail/mathquill-for-gmail/jdliianpdlmcfnjgijmgpmmpomdhllni and install the plugin.
 
 Alternatively, you can [install directly from source](https://github.com/dominique-unruh/mathquill-for-gmail/wiki/Install-from-source).
+
+Thunderbird support is experimental. Only installation from source is supported so far.
 
 ## Usage
 
